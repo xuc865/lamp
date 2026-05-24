@@ -1,0 +1,17 @@
+Writing agent: see docs/REBUTTAL_EXPERIMENT_CHARTER.md (no code paths).
+Engineers: Exp-ID to script mapping below.
+
+Exp-1  R1-W1   r1_c1_b2n_lbo_calibration.sh
+Exp-2  R1-W2   r1_c2_retrieval_ablation.sh
+Exp-3  R1-W3   r1_c3_lbo_activation_analysis.sh
+Exp-4  R1-W4   r1_c4_unified_main_rerun.sh
+Exp-5  R1-W5   r1_c5_cd_dg_epochs.sh
+Exp-6  R1-W6   r1_c6_multi_seed_stats.sh
+Exp-7  R2-W1   r2_c1_small_dataset_stability.sh
+Exp-8  R2-W2   r2_c2_efficiency_overhead.sh + r3_c4_efficiency_extended.sh
+Exp-9  R3-W2   r3_c1_visualization_export.sh
+Exp-10 R3-W2   r3_c2_head_tail_analysis.sh
+Exp-11 R3-W3   r3_c3_layer_ablation.sh
+(text) R3-W1, R1-W3, R1-Minor, R3-W5 — manuscript / letter only
+
+Run all: bash scripts/rebuttal/run_all_rebuttal.sh

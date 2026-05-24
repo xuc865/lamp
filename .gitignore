@@ -1,0 +1,20 @@
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.env
+
+# IDE
+.idea/
+.vscode/
+
+# Local outputs / deps (clone via install_env.sh)
+Dassl.pytorch/
+output/
+*.log
+
+# Generated at install
+env.sh
